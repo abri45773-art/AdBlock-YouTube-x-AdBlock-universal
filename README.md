@@ -46,12 +46,12 @@ Userscript pemblokir iklan untuk **YouTube** (desktop & mobile web) sekaligus **
 > **Penting:** Userscript **tidak bekerja** di aplikasi YouTube native (Android/iOS).
 
 ### 2. Instal Userscript
-- **Instal langsung (1-klik) dari GitHub Release terbaru:**
+- **Instal langsung (1-klik) via rilis `v1.0.1`:**
   Buka tautan berikut setelah manajer userscript terpasang:
-  [`adblock-youtube-universal.user.js` (Release Terbaru)](https://github.com/abri45773-art/AdBlock-YouTube-x-AdBlock-universal/releases/latest/download/adblock-youtube-universal.user.js)
+  [`adblock-youtube-universal.user.js` (v1.0.1 Raw)](https://github.com/abri45773-art/AdBlock-YouTube-x-AdBlock-universal/raw/refs/tags/v1.0.1/adblock-youtube-universal.user.js)
 - **Atau instal manual:**
-  1. Unduh atau salin isi file [`adblock-youtube-universal.user.js`](./adblock-youtube-universal.user.js) (atau dari halaman [Releases](https://github.com/abri45773-art/AdBlock-YouTube-x-AdBlock-universal/releases)).
-  2. Buka dashboard Tampermonkey / Violentmonkey dan pilih **Create a new script** (Buat script baru).
+  1. Buka file [`adblock-youtube-universal.user.js`](./adblock-youtube-universal.user.js) di repositori ini lalu klik **Raw** (atau unduh arsip source code dari halaman [Releases](https://github.com/abri45773-art/AdBlock-YouTube-x-AdBlock-universal/releases)).
+  2. Jika Tampermonkey / Violentmonkey tidak otomatis menampilkan halaman instalasi, buka dashboard ekstensi dan pilih **Create a new script** (Buat script baru).
   3. Tempel seluruh isi kode, lalu simpan (`Ctrl+S`).
   4. Muat ulang tab YouTube atau situs web yang ingin dibuka.
 
